@@ -1,0 +1,25 @@
+{
+ "검색창": [
+  "/search",
+  "get",
+  "q",
+  "Search the site"
+ ],
+ "도착한 화면": [
+  "/search/",
+  {
+   "q": [
+    "bread"
+   ]
+  },
+  200,
+  [
+   "# Search results",
+   "You searched for “bread”"
+  ]
+ ],
+ "보낸 뒤 응답": [
+  301,
+  "/search/?q=bread"
+ ]
+}

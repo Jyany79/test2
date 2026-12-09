@@ -1,0 +1,122 @@
+{
+ "3": [
+  "http://127.0.0.1:8000/api/v2/pages/3/",
+  "http://127.0.0.1:8000/breads/"
+ ],
+ "34": [
+  "http://127.0.0.1:8000/api/v2/pages/34/",
+  "http://127.0.0.1:8000/breads/anadama-bread/"
+ ],
+ "35": [
+  "http://127.0.0.1:8000/api/v2/pages/35/",
+  "http://127.0.0.1:8000/breads/anpan/"
+ ],
+ "36": [
+  "http://127.0.0.1:8000/api/v2/pages/36/",
+  "http://127.0.0.1:8000/breads/appam-hoppers/"
+ ],
+ "37": [
+  "http://127.0.0.1:8000/api/v2/pages/37/",
+  "http://127.0.0.1:8000/breads/arepa/"
+ ],
+ "39": [
+  "http://127.0.0.1:8000/api/v2/pages/39/",
+  "http://127.0.0.1:8000/breads/bagel/"
+ ],
+ "40": [
+  "http://127.0.0.1:8000/api/v2/pages/40/",
+  "http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/"
+ ],
+ "42": [
+  "http://127.0.0.1:8000/api/v2/pages/42/",
+  "http://127.0.0.1:8000/breads/bammy/"
+ ],
+ "49": [
+  "http://127.0.0.1:8000/api/v2/pages/49/",
+  "http://127.0.0.1:8000/breads/bazin/"
+ ],
+ "53": [
+  "http://127.0.0.1:8000/api/v2/pages/53/",
+  "http://127.0.0.1:8000/breads/bhakri/"
+ ],
+ "57": [
+  "http://127.0.0.1:8000/api/v2/pages/57/",
+  "http://127.0.0.1:8000/breads/black-bread/"
+ ],
+ "59": [
+  "http://127.0.0.1:8000/api/v2/pages/59/",
+  "http://127.0.0.1:8000/breads/bolani/"
+ ],
+ "60": [
+  "http://127.0.0.1:8000/api/v2/pages/60/",
+  "http://127.0.0.1:8000/"
+ ],
+ "61": [
+  "http://127.0.0.1:8000/api/v2/pages/61/",
+  "http://127.0.0.1:8000/blog/"
+ ],
+ "62": [
+  "http://127.0.0.1:8000/api/v2/pages/62/",
+  "http://127.0.0.1:8000/blog/wild-yeast/"
+ ],
+ "63": [
+  "http://127.0.0.1:8000/api/v2/pages/63/",
+  "http://127.0.0.1:8000/locations/"
+ ],
+ "64": [
+  "http://127.0.0.1:8000/api/v2/pages/64/",
+  "http://127.0.0.1:8000/locations/new-york/"
+ ],
+ "65": [
+  "http://127.0.0.1:8000/api/v2/pages/65/",
+  "http://127.0.0.1:8000/locations/reykjavik/"
+ ],
+ "66": [
+  "http://127.0.0.1:8000/api/v2/pages/66/",
+  "http://127.0.0.1:8000/locations/london/"
+ ],
+ "67": [
+  "http://127.0.0.1:8000/api/v2/pages/67/",
+  "http://127.0.0.1:8000/locations/wellington/"
+ ],
+ "68": [
+  "http://127.0.0.1:8000/api/v2/pages/68/",
+  "http://127.0.0.1:8000/blog/bread-circuses/"
+ ],
+ "69": [
+  "http://127.0.0.1:8000/api/v2/pages/69/",
+  "http://127.0.0.1:8000/contact-us/"
+ ],
+ "70": [
+  "http://127.0.0.1:8000/api/v2/pages/70/",
+  "http://127.0.0.1:8000/gallery/"
+ ],
+ "72": [
+  "http://127.0.0.1:8000/api/v2/pages/72/",
+  "http://127.0.0.1:8000/blog/icelandic-baking/"
+ ],
+ "73": [
+  "http://127.0.0.1:8000/api/v2/pages/73/",
+  "http://127.0.0.1:8000/blog/joy-baking-soda/"
+ ],
+ "74": [
+  "http://127.0.0.1:8000/api/v2/pages/74/",
+  "http://127.0.0.1:8000/blog/sliced-bread/"
+ ],
+ "76": [
+  "http://127.0.0.1:8000/api/v2/pages/76/",
+  "http://127.0.0.1:8000/about/"
+ ],
+ "77": [
+  "http://127.0.0.1:8000/api/v2/pages/77/",
+  "http://127.0.0.1:8000/blog/desserts-benefits/"
+ ],
+ "78": [
+  "http://127.0.0.1:8000/api/v2/pages/78/",
+  "http://127.0.0.1:8000/locations/hofn/"
+ ],
+ "79": [
+  "http://127.0.0.1:8000/api/v2/pages/79/",
+  "http://127.0.0.1:8000/locations/akranes/"
+ ]
+}

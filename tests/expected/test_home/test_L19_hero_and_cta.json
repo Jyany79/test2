@@ -1,0 +1,25 @@
+{
+ "CTA 링크": [
+  [
+   "Learn more about Wagtail",
+   "/about/"
+  ]
+ ],
+ "CTA를 누른 결과": [
+  200,
+  "Wagtail demo bakery About"
+ ],
+ "문구와 CTA": [
+  "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+  "Learn more about Wagtail"
+ ],
+ "배경 이미지": [
+  {
+   "background": true,
+   "height": 339,
+   "image": "Breads 1",
+   "width": 1080
+  }
+ ],
+ "제목": "Welcome to the Wagtail Bakery!"
+}

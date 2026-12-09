@@ -1,0 +1,74 @@
+{
+ "/locations/akranes/": {
+  "금 10:00": "open",
+  "목 10:00": "closed",
+  "수 05:59": "closed",
+  "수 06:00": "open",
+  "수 10:00": "open",
+  "월 10:00": "open",
+  "월 23:30": "closed",
+  "일 10:00": "closed",
+  "토 10:00": "open",
+  "화 10:00": "closed"
+ },
+ "/locations/hofn/": {
+  "금 10:00": "open",
+  "목 10:00": "closed",
+  "수 05:59": "closed",
+  "수 06:00": "open",
+  "수 10:00": "open",
+  "월 10:00": "open",
+  "월 23:30": "closed",
+  "일 10:00": "closed",
+  "토 10:00": "open",
+  "화 10:00": "closed"
+ },
+ "/locations/london/": {
+  "금 10:00": "closed",
+  "목 10:00": "closed",
+  "수 05:59": "closed",
+  "수 06:00": "closed",
+  "수 10:00": "open",
+  "월 10:00": "open",
+  "월 23:30": "closed",
+  "일 10:00": "open",
+  "토 10:00": "open",
+  "화 10:00": "closed"
+ },
+ "/locations/new-york/": {
+  "금 10:00": "open",
+  "목 10:00": "closed",
+  "수 05:59": "closed",
+  "수 06:00": "closed",
+  "수 10:00": "open",
+  "월 10:00": "open",
+  "월 23:30": "closed",
+  "일 10:00": "closed",
+  "토 10:00": "closed",
+  "화 10:00": "closed"
+ },
+ "/locations/reykjavik/": {
+  "금 10:00": "open",
+  "목 10:00": "closed",
+  "수 05:59": "closed",
+  "수 06:00": "open",
+  "수 10:00": "open",
+  "월 10:00": "open",
+  "월 23:30": "closed",
+  "일 10:00": "closed",
+  "토 10:00": "open",
+  "화 10:00": "closed"
+ },
+ "/locations/wellington/": {
+  "금 10:00": "open",
+  "목 10:00": "closed",
+  "수 05:59": "closed",
+  "수 06:00": "closed",
+  "수 10:00": "open",
+  "월 10:00": "open",
+  "월 23:30": "closed",
+  "일 10:00": "closed",
+  "토 10:00": "open",
+  "화 10:00": "closed"
+ }
+}

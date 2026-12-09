@@ -1,0 +1,23 @@
+{
+ "documents/": [
+  200,
+  [
+   "items",
+   "meta"
+  ]
+ ],
+ "images/": [
+  200,
+  [
+   "items",
+   "meta"
+  ]
+ ],
+ "pages/": [
+  200,
+  [
+   "items",
+   "meta"
+  ]
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "글": [
+  "# Contact Us",
+  "We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site.",
+  "This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email.",
+  "Subject",
+  "*",
+  "Your Name",
+  "*",
+  "Your Email",
+  "*",
+  "Purpose",
+  "*",
+  "Comment",
+  "Question",
+  "Feedback",
+  "Body",
+  "*",
+  "What's on your mind?"
+ ],
+ "응답": 200,
+ "입력 칸": [
+  {
+   "name": "subject",
+   "미리 든 값": null,
+   "이름표": "Subject",
+   "종류": "text",
+   "필수": true,
+   "필수 표시": true
+  },
+  {
+   "name": "your_name",
+   "미리 든 값": null,
+   "이름표": "Your Name",
+   "종류": "text",
+   "필수": true,
+   "필수 표시": true
+  },
+  {
+   "name": "your_email",
+   "미리 든 값": "you@example.com",
+   "이름표": "Your Email",
+   "종류": "email",
+   "필수": true,
+   "필수 표시": true
+  },
+  {
+   "name": "purpose",
+   "미리 든 값": null,
+   "선택지": [
+    "Comment",
+    "Question",
+    "Feedback"
+   ],
+   "이름표": "Purpose",
+   "종류": "select",
+   "필수": false,
+   "필수 표시": true
+  },
+  {
+   "name": "body",
+   "미리 든 값": null,
+   "이름표": "Body",
+   "종류": "textarea",
+   "필수": true,
+   "필수 표시": true
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "글": [
+  "# Locations",
+  "You can find our fine bakeries in friendly cities all over the world.",
+  "# Akranes",
+  "Skagabraut 43, 300 Akranes, Iceland",
+  "Map",
+  "# Hof",
+  "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+  "Map",
+  "# Höfn",
+  "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+  "Map",
+  "# Reykjavik",
+  "Laugavegur 36, 101 Reykjavík, Iceland",
+  "Map",
+  "# Selfoss",
+  "Eyravegur, 800 Selfoss, Iceland",
+  "Map",
+  "# Vik",
+  "Klettsvegi 1, 870 Vík, Iceland",
+  "Map"
+ ],
+ "링크": [
+  [
+   "Akranes",
+   "/locations/akranes/"
+  ],
+  [
+   "Map",
+   "https://google.com/maps/?q=64.3214253,-22.0674947"
+  ],
+  [
+   "Hof",
+   "/locations/new-york/"
+  ],
+  [
+   "Map",
+   "https://google.com/maps/?q=63.9095213,-16.7093877"
+  ],
+  [
+   "Höfn",
+   "/locations/hofn/"
+  ],
+  [
+   "Map",
+   "https://google.com/maps/?q=64.2518583,-15.2037097"
+  ],
+  [
+   "Reykjavik",
+   "/locations/reykjavik/"
+  ],
+  [
+   "Map",
+   "https://google.com/maps/?q=64.144018, -21.950953"
+  ],
+  [
+   "Selfoss",
+   "/locations/wellington/"
+  ],
+  [
+   "Map",
+   "https://google.com/maps/?q=63.9375899, -21.0419085"
+  ],
+  [
+   "Vik",
+   "/locations/london/"
+  ],
+  [
+   "Map",
+   "https://google.com/maps/?q=63.419061,-19.0064982"
+  ]
+ ],
+ "매장 이름": [
+  "Akranes",
+  "Hof",
+  "Höfn",
+  "Reykjavik",
+  "Selfoss",
+  "Vik"
+ ],
+ "응답": 200,
+ "이미지": [
+  {
+   "alt": "Akranes",
+   "height": 270,
+   "image": "Akranes",
+   "width": 660
+  },
+  {
+   "alt": "Glacier descending near Hof",
+   "height": 270,
+   "image": "Glacier descending near Hof",
+   "width": 660
+  },
+  {
+   "alt": "Höfn from above",
+   "height": 270,
+   "image": "Höfn from above",
+   "width": 660
+  },
+  {
+   "alt": "Image by Sverrir Thorolfsson",
+   "height": 270,
+   "image": "Image by Sverrir Thorolfsson",
+   "width": 660
+  },
+  {
+   "alt": "Image by Ævar Guðmundsson",
+   "height": 270,
+   "image": "Image by Ævar Guðmundsson",
+   "width": 660
+  },
+  {
+   "alt": "Old buildings above Vik",
+   "height": 270,
+   "image": "Old buildings above Vik",
+   "width": 660
+  }
+ ]
+}

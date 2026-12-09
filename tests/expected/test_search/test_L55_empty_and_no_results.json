@@ -1,0 +1,30 @@
+{
+ "/search/": [
+  200,
+  [
+   "# Search results",
+   "You didn’t search for anything!"
+  ]
+ ],
+ "/search/?q=": [
+  200,
+  [
+   "# Search results",
+   "You didn’t search for anything!"
+  ]
+ ],
+ "/search/?q=bread+yeast": [
+  200,
+  [
+   "# Search results",
+   "No results found"
+  ]
+ ],
+ "/search/?q=zzzqqq": [
+  200,
+  [
+   "# Search results",
+   "No results found"
+  ]
+ ]
+}

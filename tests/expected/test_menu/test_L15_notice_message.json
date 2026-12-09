@@ -1,0 +1,10 @@
+{
+ "다시 열면": [],
+ "안내": [
+  "There are no blog posts tagged with \"no-such-tag\""
+ ],
+ "응답": [
+  302,
+  "/blog/"
+ ]
+}

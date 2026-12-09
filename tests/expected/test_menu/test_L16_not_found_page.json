@@ -1,0 +1,26 @@
+{
+ "/blog/no-such-post/": [
+  404,
+  "Wagtail demo bakery",
+  [
+   "# Page not found",
+   "# Sorry, this page could not be found."
+  ]
+ ],
+ "/breads/no-such-bread/": [
+  404,
+  "Wagtail demo bakery",
+  [
+   "# Page not found",
+   "# Sorry, this page could not be found."
+  ]
+ ],
+ "/nope/": [
+  404,
+  "Wagtail demo bakery",
+  [
+   "# Page not found",
+   "# Sorry, this page could not be found."
+  ]
+ ]
+}

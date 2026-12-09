@@ -1,0 +1,90 @@
+{
+ "/breads/": {
+  "빵": [
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan",
+   "Anadama"
+  ],
+  "응답": 200,
+  "쪽 넘김": [
+   "previous",
+   "1 (current)",
+   "next"
+  ],
+  "쪽 링크": []
+ },
+ "/breads/?page=1": {
+  "빵": [
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan",
+   "Anadama"
+  ],
+  "응답": 200,
+  "쪽 넘김": [
+   "previous",
+   "1 (current)",
+   "next"
+  ],
+  "쪽 링크": []
+ },
+ "/breads/?page=99": {
+  "빵": [
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan",
+   "Anadama"
+  ],
+  "응답": 200,
+  "쪽 넘김": [
+   "previous",
+   "1 (current)",
+   "next"
+  ],
+  "쪽 링크": []
+ },
+ "/breads/?page=abc": {
+  "빵": [
+   "Bolani",
+   "Black bread",
+   "Bhakri",
+   "Bazin",
+   "Bammy",
+   "Baguette",
+   "Bagel",
+   "Arepa",
+   "Appam",
+   "Anpan",
+   "Anadama"
+  ],
+  "응답": 200,
+  "쪽 넘김": [
+   "previous",
+   "1 (current)",
+   "next"
+  ],
+  "쪽 링크": []
+ }
+}

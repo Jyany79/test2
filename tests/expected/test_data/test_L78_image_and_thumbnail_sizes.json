@@ -1,0 +1,982 @@
+{
+ "원본": {
+  "Afghan Bolani": {
+   "DB의 크기": [
+    1280,
+    960
+   ],
+   "실제 크기": [
+    1280,
+    960
+   ],
+   "파일": "original_images/Bolani_Afghan_bread_01.jpg"
+  },
+  "Akranes": {
+   "DB의 크기": [
+    1200,
+    800
+   ],
+   "실제 크기": [
+    1200,
+    800
+   ],
+   "파일": "original_images/Akranes.jpg"
+  },
+  "Anadama_bread": {
+   "DB의 크기": [
+    1200,
+    800
+   ],
+   "실제 크기": [
+    1200,
+    800
+   ],
+   "파일": "original_images/Anadama_bread_1.jpg"
+  },
+  "Appam": {
+   "DB의 크기": [
+    1200,
+    541
+   ],
+   "실제 크기": [
+    1200,
+    541
+   ],
+   "파일": "original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG"
+  },
+  "Arepa": {
+   "DB의 크기": [
+    1200,
+    900
+   ],
+   "실제 크기": [
+    1200,
+    900
+   ],
+   "파일": "original_images/Arepa_asada.JPG"
+  },
+  "Bagel": {
+   "DB의 크기": [
+    1200,
+    1038
+   ],
+   "실제 크기": [
+    1200,
+    1038
+   ],
+   "파일": "original_images/Bagel.jpg"
+  },
+  "Baguette": {
+   "DB의 크기": [
+    1200,
+    583
+   ],
+   "실제 크기": [
+    1200,
+    583
+   ],
+   "파일": "original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg"
+  },
+  "Baking Soda": {
+   "DB의 크기": [
+    1024,
+    678
+   ],
+   "실제 크기": [
+    1024,
+    678
+   ],
+   "파일": "original_images/bakingsoda.jpg"
+  },
+  "Bammies": {
+   "DB의 크기": [
+    1200,
+    1078
+   ],
+   "실제 크기": [
+    1200,
+    1078
+   ],
+   "파일": "original_images/Bammies.jpg"
+  },
+  "Bazin": {
+   "DB의 크기": [
+    1200,
+    900
+   ],
+   "실제 크기": [
+    1200,
+    900
+   ],
+   "파일": "original_images/Bazin.jpg"
+  },
+  "Bedouins": {
+   "DB의 크기": [
+    1000,
+    669
+   ],
+   "실제 크기": [
+    1000,
+    669
+   ],
+   "파일": "original_images/Bedouins_making_bread.jpg"
+  },
+  "Belgian Waffle": {
+   "DB의 크기": [
+    1200,
+    910
+   ],
+   "실제 크기": [
+    1200,
+    910
+   ],
+   "파일": "original_images/Belgische_waffeln.jpg"
+  },
+  "Bhakri": {
+   "DB의 크기": [
+    1200,
+    900
+   ],
+   "실제 크기": [
+    1200,
+    900
+   ],
+   "파일": "original_images/Bhakri_1.jpg"
+  },
+  "Boston Cream Pie": {
+   "DB의 크기": [
+    1024,
+    683
+   ],
+   "실제 크기": [
+    1024,
+    683
+   ],
+   "파일": "original_images/bostoncream.jpg"
+  },
+  "Breads 1": {
+   "DB의 크기": [
+    1080,
+    831
+   ],
+   "실제 크기": [
+    1080,
+    831
+   ],
+   "파일": "original_images/breads1.jpg"
+  },
+  "Breads 2": {
+   "DB의 크기": [
+    1080,
+    1151
+   ],
+   "실제 크기": [
+    1080,
+    1151
+   ],
+   "파일": "original_images/breads2.jpg"
+  },
+  "Breads 3": {
+   "DB의 크기": [
+    1080,
+    1080
+   ],
+   "실제 크기": [
+    1080,
+    1080
+   ],
+   "파일": "original_images/breads3.jpg"
+  },
+  "Breads 4": {
+   "DB의 크기": [
+    1080,
+    1240
+   ],
+   "실제 크기": [
+    1080,
+    1240
+   ],
+   "파일": "original_images/breads4.jpg"
+  },
+  "Breads 5": {
+   "DB의 크기": [
+    800,
+    600
+   ],
+   "실제 크기": [
+    800,
+    600
+   ],
+   "파일": "original_images/bread5.jpg"
+  },
+  "Breads 6": {
+   "DB의 크기": [
+    1008,
+    756
+   ],
+   "실제 크기": [
+    1008,
+    756
+   ],
+   "파일": "original_images/bread6.jpg"
+  },
+  "Bunanpankatori": {
+   "DB의 크기": [
+    800,
+    640
+   ],
+   "실제 크기": [
+    800,
+    640
+   ],
+   "파일": "original_images/Bean-jam-bunanpankatori-cityjapan.JPG"
+  },
+  "Glacier descending near Hof": {
+   "DB의 크기": [
+    1200,
+    948
+   ],
+   "실제 크기": [
+    1200,
+    948
+   ],
+   "파일": "original_images/hof-cornell-university-filter.jpg"
+  },
+  "Höfn from above": {
+   "DB의 크기": [
+    1200,
+    800
+   ],
+   "실제 크기": [
+    1200,
+    800
+   ],
+   "파일": "original_images/Hofn.jpg"
+  },
+  "Image by Sverrir Thorolfsson": {
+   "DB의 크기": [
+    992,
+    971
+   ],
+   "실제 크기": [
+    992,
+    971
+   ],
+   "파일": "original_images/reykjavik-sverrir-thorolfsson.jpg"
+  },
+  "Image by Ævar Guðmundsson": {
+   "DB의 크기": [
+    1400,
+    932
+   ],
+   "실제 크기": [
+    1400,
+    932
+   ],
+   "파일": "original_images/aevar-gudmundsson-selfoss.jpg"
+  },
+  "Lightnin' Hopkins": {
+   "DB의 크기": [
+    150,
+    162
+   ],
+   "실제 크기": [
+    150,
+    162
+   ],
+   "파일": "original_images/lightnin_hopkins.jpg"
+  },
+  "Misc Breads": {
+   "DB의 크기": [
+    1200,
+    796
+   ],
+   "실제 크기": [
+    1200,
+    796
+   ],
+   "파일": "original_images/Breads_1.jpg"
+  },
+  "Muddy Waters": {
+   "DB의 크기": [
+    611,
+    672
+   ],
+   "실제 크기": [
+    611,
+    672
+   ],
+   "파일": "original_images/muddy_waters_hUPkmSW.jpg"
+  },
+  "Old buildings above Vik": {
+   "DB의 크기": [
+    1400,
+    981
+   ],
+   "실제 크기": [
+    1400,
+    981
+   ],
+   "파일": "original_images/vik.jpg"
+  },
+  "Olivia Ava": {
+   "DB의 크기": [
+    300,
+    294
+   ],
+   "실제 크기": [
+    300,
+    282
+   ],
+   "파일": "original_images/olivia_ava.jpeg"
+  },
+  "Roberta Johnson": {
+   "DB의 크기": [
+    300,
+    282
+   ],
+   "실제 크기": [
+    300,
+    282
+   ],
+   "파일": "original_images/roberta_johnson.jpeg"
+  },
+  "Rye Bread": {
+   "DB의 크기": [
+    1200,
+    773
+   ],
+   "실제 크기": [
+    1200,
+    773
+   ],
+   "파일": "original_images/Sourdough_rye_with_walnuts.jpg"
+  },
+  "Sandwich Bread": {
+   "DB의 크기": [
+    1024,
+    677
+   ],
+   "실제 크기": [
+    1024,
+    677
+   ],
+   "파일": "original_images/sliced.jpg"
+  },
+  "Soda Bread": {
+   "DB의 크기": [
+    733,
+    481
+   ],
+   "실제 크기": [
+    733,
+    481
+   ],
+   "파일": "original_images/soda_bread.jpg"
+  },
+  "Sprint Crew": {
+   "DB의 크기": [
+    1000,
+    750
+   ],
+   "실제 크기": [
+    1000,
+    750
+   ],
+   "파일": "original_images/sprint_crew.jpg"
+  },
+  "Yeast": {
+   "DB의 크기": [
+    1024,
+    682
+   ],
+   "실제 크기": [
+    1024,
+    682
+   ],
+   "파일": "original_images/yeast.jpg"
+  },
+  "Ølandshvedebrød": {
+   "DB의 크기": [
+    1000,
+    664
+   ],
+   "실제 크기": [
+    1000,
+    664
+   ],
+   "파일": "original_images/Olandshvedebrod_6082070226.jpg"
+  }
+ },
+ "화면의 그림": {
+  "/": [
+   [
+    "Breads 1",
+    1080,
+    339
+   ],
+   [
+    "Misc Breads",
+    200,
+    200
+   ],
+   [
+    "Anadama_bread",
+    180,
+    140
+   ],
+   [
+    "Bunanpankatori",
+    180,
+    140
+   ],
+   [
+    "Appam",
+    180,
+    140
+   ],
+   [
+    "Arepa",
+    180,
+    140
+   ],
+   [
+    "Glacier descending near Hof",
+    430,
+    210
+   ],
+   [
+    "Image by Sverrir Thorolfsson",
+    430,
+    210
+   ],
+   [
+    "Old buildings above Vik",
+    430,
+    210
+   ],
+   [
+    "Yeast",
+    430,
+    254
+   ],
+   [
+    "Bedouins",
+    430,
+    254
+   ],
+   [
+    "Ølandshvedebrød",
+    430,
+    254
+   ],
+   [
+    "Baking Soda",
+    430,
+    254
+   ],
+   [
+    "Sandwich Bread",
+    430,
+    254
+   ],
+   [
+    "Boston Cream Pie",
+    430,
+    254
+   ]
+  ],
+  "/about/": [
+   [
+    "Sprint Crew",
+    500,
+    375
+   ]
+  ],
+  "/blog/": [
+   [
+    "Ølandshvedebrød",
+    850,
+    450
+   ],
+   [
+    "Boston Cream Pie",
+    850,
+    450
+   ],
+   [
+    "Bedouins",
+    850,
+    450
+   ],
+   [
+    "Baking Soda",
+    850,
+    450
+   ],
+   [
+    "Sandwich Bread",
+    850,
+    450
+   ],
+   [
+    "Yeast",
+    850,
+    450
+   ]
+  ],
+  "/blog/bread-circuses/": [
+   [
+    "Bedouins",
+    1000,
+    313
+   ],
+   [
+    "Olivia Ava",
+    50,
+    50
+   ],
+   [
+    "Soda Bread",
+    481,
+    481
+   ],
+   [
+    "Breads 4",
+    600,
+    600
+   ]
+  ],
+  "/blog/desserts-benefits/": [
+   [
+    "Boston Cream Pie",
+    1024,
+    321
+   ],
+   [
+    "Olivia Ava",
+    50,
+    50
+   ],
+   [
+    "Breads 6",
+    600,
+    600
+   ]
+  ],
+  "/blog/icelandic-baking/": [
+   [
+    "Ølandshvedebrød",
+    1000,
+    314
+   ],
+   [
+    "Lightnin' Hopkins",
+    50,
+    50
+   ],
+   [
+    "Baking Soda",
+    600,
+    600
+   ],
+   [
+    "Breads 5",
+    600,
+    600
+   ]
+  ],
+  "/blog/joy-baking-soda/": [
+   [
+    "Baking Soda",
+    1024,
+    320
+   ],
+   [
+    "Lightnin' Hopkins",
+    50,
+    50
+   ],
+   [
+    "Roberta Johnson",
+    50,
+    50
+   ],
+   [
+    "Breads 6",
+    600,
+    600
+   ],
+   [
+    "Misc Breads",
+    600,
+    600
+   ]
+  ],
+  "/blog/sliced-bread/": [
+   [
+    "Sandwich Bread",
+    1024,
+    321
+   ],
+   [
+    "Roberta Johnson",
+    50,
+    50
+   ],
+   [
+    "Lightnin' Hopkins",
+    50,
+    50
+   ],
+   [
+    "Belgian Waffle",
+    600,
+    600
+   ]
+  ],
+  "/blog/wild-yeast/": [
+   [
+    "Yeast",
+    1024,
+    320
+   ],
+   [
+    "Roberta Johnson",
+    50,
+    50
+   ],
+   [
+    "Rye Bread",
+    600,
+    600
+   ]
+  ],
+  "/breads/": [
+   [
+    "Afghan Bolani",
+    180,
+    180
+   ],
+   [
+    "Rye Bread",
+    180,
+    180
+   ],
+   [
+    "Bhakri",
+    180,
+    180
+   ],
+   [
+    "Bazin",
+    180,
+    180
+   ],
+   [
+    "Bammies",
+    180,
+    180
+   ],
+   [
+    "Baguette",
+    180,
+    180
+   ],
+   [
+    "Bagel",
+    180,
+    180
+   ],
+   [
+    "Arepa",
+    180,
+    180
+   ],
+   [
+    "Appam",
+    180,
+    180
+   ],
+   [
+    "Bunanpankatori",
+    180,
+    180
+   ],
+   [
+    "Anadama_bread",
+    180,
+    180
+   ]
+  ],
+  "/breads/anadama-bread/": [
+   [
+    "Anadama_bread",
+    500,
+    333
+   ],
+   [
+    "Anadama_bread",
+    500,
+    333
+   ]
+  ],
+  "/breads/anpan/": [
+   [
+    "Bunanpankatori",
+    500,
+    400
+   ],
+   [
+    "Bunanpankatori",
+    500,
+    400
+   ]
+  ],
+  "/breads/appam-hoppers/": [
+   [
+    "Appam",
+    500,
+    225
+   ],
+   [
+    "Appam",
+    500,
+    225
+   ]
+  ],
+  "/breads/arepa/": [
+   [
+    "Arepa",
+    500,
+    375
+   ],
+   [
+    "Arepa",
+    500,
+    375
+   ]
+  ],
+  "/breads/bagel/": [
+   [
+    "Bagel",
+    500,
+    432
+   ],
+   [
+    "Bagel",
+    500,
+    432
+   ]
+  ],
+  "/breads/baguette-french-stick-french-bread/": [
+   [
+    "Baguette",
+    500,
+    242
+   ],
+   [
+    "Baguette",
+    500,
+    242
+   ]
+  ],
+  "/breads/bammy/": [
+   [
+    "Bammies",
+    500,
+    449
+   ],
+   [
+    "Bammies",
+    500,
+    449
+   ]
+  ],
+  "/breads/bazin/": [
+   [
+    "Bazin",
+    500,
+    375
+   ],
+   [
+    "Bazin",
+    500,
+    375
+   ]
+  ],
+  "/breads/bhakri/": [
+   [
+    "Bhakri",
+    500,
+    375
+   ],
+   [
+    "Bhakri",
+    500,
+    375
+   ]
+  ],
+  "/breads/black-bread/": [
+   [
+    "Rye Bread",
+    500,
+    322
+   ],
+   [
+    "Rye Bread",
+    500,
+    322
+   ]
+  ],
+  "/breads/bolani/": [
+   [
+    "Afghan Bolani",
+    500,
+    375
+   ],
+   [
+    "Afghan Bolani",
+    500,
+    375
+   ]
+  ],
+  "/contact-us/": [],
+  "/gallery/": [
+   [
+    "Ølandshvedebrød",
+    1000,
+    314
+   ],
+   [
+    "Breads 1",
+    285,
+    200
+   ],
+   [
+    "Breads 2",
+    285,
+    200
+   ],
+   [
+    "Breads 3",
+    285,
+    200
+   ],
+   [
+    "Breads 4",
+    285,
+    200
+   ],
+   [
+    "Breads 5",
+    285,
+    200
+   ],
+   [
+    "Breads 6",
+    285,
+    200
+   ],
+   [
+    "Yeast",
+    285,
+    200
+   ],
+   [
+    "Bedouins",
+    285,
+    200
+   ],
+   [
+    "Ølandshvedebrød",
+    285,
+    200
+   ],
+   [
+    "Soda Bread",
+    285,
+    200
+   ],
+   [
+    "Sandwich Bread",
+    285,
+    200
+   ]
+  ],
+  "/locations/": [
+   [
+    "Akranes",
+    660,
+    270
+   ],
+   [
+    "Glacier descending near Hof",
+    660,
+    270
+   ],
+   [
+    "Höfn from above",
+    660,
+    270
+   ],
+   [
+    "Image by Sverrir Thorolfsson",
+    660,
+    270
+   ],
+   [
+    "Image by Ævar Guðmundsson",
+    660,
+    270
+   ],
+   [
+    "Old buildings above Vik",
+    660,
+    270
+   ]
+  ],
+  "/locations/akranes/": [
+   [
+    "Akranes",
+    1200,
+    376
+   ]
+  ],
+  "/locations/hofn/": [
+   [
+    "Höfn from above",
+    1200,
+    376
+   ]
+  ],
+  "/locations/london/": [
+   [
+    "Old buildings above Vik",
+    1400,
+    439
+   ]
+  ],
+  "/locations/new-york/": [
+   [
+    "Glacier descending near Hof",
+    1200,
+    375
+   ]
+  ],
+  "/locations/reykjavik/": [
+   [
+    "Image by Sverrir Thorolfsson",
+    992,
+    311
+   ]
+  ],
+  "/locations/wellington/": [
+   [
+    "Image by Ævar Guðmundsson",
+    1400,
+    438
+   ]
+  ]
+ }
+}

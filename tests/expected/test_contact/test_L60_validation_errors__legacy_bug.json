@@ -1,0 +1,51 @@
+{
+ "subject만 비움": {
+  "오류": [
+   "This field is required."
+  ],
+  "응답": 200,
+  "입력 칸에 남은 값": {
+   "body": null,
+   "purpose": null,
+   "subject": null,
+   "your_email": "visitor@example.com",
+   "your_name": "Test Visitor"
+  }
+ },
+ "모두 비움": {
+  "오류": [
+   "This field is required."
+  ],
+  "응답": 200,
+  "입력 칸에 남은 값": {
+   "body": null,
+   "purpose": null,
+   "subject": null,
+   "your_email": null,
+   "your_name": null
+  }
+ },
+ "선택지에 없는 값": {
+  "오류": [],
+  "응답": 200,
+  "입력 칸에 남은 값": {
+   "body": null,
+   "purpose": null,
+   "subject": "Rye on Sunday?",
+   "your_email": "visitor@example.com",
+   "your_name": "Test Visitor"
+  }
+ },
+ "이메일 형식이 틀림": {
+  "오류": [],
+  "응답": 200,
+  "입력 칸에 남은 값": {
+   "body": null,
+   "purpose": null,
+   "subject": "Rye on Sunday?",
+   "your_email": "not-an-email",
+   "your_name": "Test Visitor"
+  }
+ },
+ "저장된 제출 수 변화": 0
+}
